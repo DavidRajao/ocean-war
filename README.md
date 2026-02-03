@@ -1,5 +1,5 @@
 # Ocean War
-Jeu Python solo réalisé avec Tkinter
+Jeu Python solo réalisé avec Tkinter.
 ## Description
 Ce jeu oppose deux organisations représentées par des navires : l’Organisation Maritime Internationale (OM), contrôlée par le joueur, et l’Organisation des Pays Exportateurs de Pétrole (OP), l’organisation ennemie contrôlée par l’ordinateur.
 ### Objectifs
@@ -17,6 +17,7 @@ Lorsque le navire ennemi (OP) a un budget négatif ou lorsque suffisament de zon
 - Touche P : déplacer la plateforme pétrolière
 - Touche N : ramasser automatiquement une nappe d'hydrocarbure
 - Touche V : ajouter une nouvelle zone protégée
+## Capture d'écran
+<img width="902" height="732" alt="image" src="https://github.com/user-attachments/assets/f12a9bea-f356-466d-8d78-207c77614142" />
 
-    
     
