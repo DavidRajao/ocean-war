@@ -20,4 +20,8 @@ Lorsque le navire ennemi (OP) a un budget négatif ou lorsque suffisament de zon
 ## Capture d'écran
 <img width="902" height="732" alt="image" src="https://github.com/user-attachments/assets/f12a9bea-f356-466d-8d78-207c77614142" />
 
+## Crédits
+Une partie de ce projet est basée sur du code fourni par mon professeur dans le cadre de mon enseignement en programmation.
+
+J'ai tout de même programmé une grande partie des fonctionnalités (optimisation du déplacement du navire ennemi, fonctionnement des tourbillons, gestion des scores, etc...).
     
